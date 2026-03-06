@@ -142,7 +142,7 @@ export default function DashboardPage() {
                                                     <div className="text-right">
                                                         <div className="flex items-baseline justify-end gap-1">
                                                             <span className="text-[10px] font-black text-primary uppercase">Rp</span>
-                                                            <span className="text-xl font-black">{(booking.totalPrice / 1000).toLocaleString('id-ID')}rb</span>
+                                                            <span className="text-xl font-black text-primary">{(booking.totalPrice / 1000).toLocaleString('id-ID')}rb</span>
                                                         </div>
                                                         <span className="text-[10px] text-slate-400 font-bold uppercase tracking-widest block">Total Harga</span>
                                                     </div>
