@@ -20,7 +20,7 @@ export default function LoginPage() {
 
         // Mock Login Logic
         const users = await db.getUsers()
-        const user = users.find(u => u.email === email)
+        const user = users.find((u: any) => u.email === email)
 
         if (user) {
             // Save current user to local storage for persistent session
